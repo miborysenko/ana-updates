@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Tue, 08 Dec 2026 11:37:25 -0500</pubDate>
+            <sparkle:version>202612081632</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612081632/Ana-macOS-202612081632.zip" length="20481054" type="application/octet-stream" sparkle:edSignature="oBw3i6VCTASdifIJ0DAqBTOR0JRy/2SMDQsKM6pwaJoEe24jxbhPB3T49ZV0sXhj9uFVTbymqXPjGzXUppzLBw=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Tue, 08 Dec 2026 10:29:43 -0500</pubDate>
             <sparkle:version>202612081523</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612081149/Ana-macOS-202612081149.zip" length="20213339" type="application/octet-stream" sparkle:edSignature="uW3lJP+SUWySWNSy/FBE8imVUdlWpharsebs0VTaA38UScGyHz1CeuHnnIbivyWl2nCVF1jBWSunJVHYbZpWAg=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Tue, 01 Dec 2026 14:04:07 -0500</pubDate>
-            <sparkle:version>202612011851</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612011851/Ana-macOS-202612011851.zip" length="20207698" type="application/octet-stream" sparkle:edSignature="0HLhNoTFhSKLx8+9vwylRcACxLdtYLe5qhTut7Y4MDSnVP/AQu+A80U6qTgYqCCWBrnrIHVGpbM2HyFFjHx4Cg=="/>
         </item>
     </channel>
 </rss>
