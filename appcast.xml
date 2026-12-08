@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Tue, 08 Dec 2026 13:33:15 -0500</pubDate>
+            <sparkle:version>202612081828</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612081828/Ana-macOS-202612081828.zip" length="20503660" type="application/octet-stream" sparkle:edSignature="hCMwaPsY7/C+hkrnKSOuTxdrVWj2dVisFFpXA21UeMhcPZA4JRThdZGl/RVy1XFH5fJuD6/3w18PubE81yCiBQ=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Tue, 08 Dec 2026 11:37:25 -0500</pubDate>
             <sparkle:version>202612081632</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612081523/Ana-macOS-202612081523.zip" length="20484132" type="application/octet-stream" sparkle:edSignature="PGTui1OvaIwCdy5iujYeECI22YsW11zVV6+IKuO23STnT1q9d5A5B/bnJdJLl9mYrTmep9/CmLNhw1Ktj/sxAA=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Tue, 08 Dec 2026 06:52:27 -0500</pubDate>
-            <sparkle:version>202612081149</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612081149/Ana-macOS-202612081149.zip" length="20213339" type="application/octet-stream" sparkle:edSignature="uW3lJP+SUWySWNSy/FBE8imVUdlWpharsebs0VTaA38UScGyHz1CeuHnnIbivyWl2nCVF1jBWSunJVHYbZpWAg=="/>
         </item>
     </channel>
 </rss>
