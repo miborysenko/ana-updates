@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Wed, 09 Dec 2026 02:07:43 -0500</pubDate>
+            <sparkle:version>202612090703</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612090703/Ana-macOS-202612090703.zip" length="20877992" type="application/octet-stream" sparkle:edSignature="NlCQQyphVgnOp8+IQZLwN5Kl6j3OOi5iE5KPh1iz7dRgDAKwZ2EJMD5iem0SdMdxFaRu2le/m4zNP63q6Q+iDQ=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Wed, 09 Dec 2026 01:20:13 -0500</pubDate>
             <sparkle:version>202612090616</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612090427/Ana-macOS-202612090427.zip" length="20708107" type="application/octet-stream" sparkle:edSignature="v8nmoE1YEsvo3dhEDSNdO92AUW+/HAFAH8W86RaeAlrTYHn60oTMoq8xKf4Rfak5MRkXZGss8O8DlXJRYbIwBA=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Tue, 08 Dec 2026 18:16:39 -0500</pubDate>
-            <sparkle:version>202612082313</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612082313/Ana-macOS-202612082313.zip" length="20514016" type="application/octet-stream" sparkle:edSignature="lVPfSiVSYcnobmcNcbOKx0Ft2ywMhARBKzmmGgjn0UXI6eIgeeHVLshxJYGuCnOWtyRC1uf0bqi8IqwoGHKdBw=="/>
         </item>
     </channel>
 </rss>
