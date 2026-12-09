@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Wed, 09 Dec 2026 08:50:46 -0500</pubDate>
+            <sparkle:version>202612091348</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612091348/Ana-macOS-202612091348.zip" length="20914777" type="application/octet-stream" sparkle:edSignature="B711g1XQfujaod9rYDHTc0jgj0HoWgrNifPCCAI7sjlOfTiA/tqD3yYLboGujyovsTA5ji2E6rZDzyeOyTXyCQ=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Wed, 09 Dec 2026 04:39:53 -0500</pubDate>
             <sparkle:version>202612090937</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612090829/Ana-macOS-202612090829.zip" length="20888986" type="application/octet-stream" sparkle:edSignature="L30820S9OGZ6t6MEixhdbIBVgXrdbQzoo8h+3Ww/xf3OjdmnumUK59rZay4HnPlkwqYJlrNnozIsoTOGSWptBQ=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Wed, 09 Dec 2026 02:07:43 -0500</pubDate>
-            <sparkle:version>202612090703</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612090703/Ana-macOS-202612090703.zip" length="20877992" type="application/octet-stream" sparkle:edSignature="NlCQQyphVgnOp8+IQZLwN5Kl6j3OOi5iE5KPh1iz7dRgDAKwZ2EJMD5iem0SdMdxFaRu2le/m4zNP63q6Q+iDQ=="/>
         </item>
     </channel>
 </rss>
