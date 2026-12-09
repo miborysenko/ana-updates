@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Tue, 08 Dec 2026 23:33:35 -0500</pubDate>
+            <sparkle:version>202612090427</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612090427/Ana-macOS-202612090427.zip" length="20708107" type="application/octet-stream" sparkle:edSignature="v8nmoE1YEsvo3dhEDSNdO92AUW+/HAFAH8W86RaeAlrTYHn60oTMoq8xKf4Rfak5MRkXZGss8O8DlXJRYbIwBA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Tue, 08 Dec 2026 18:16:39 -0500</pubDate>
             <sparkle:version>202612082313</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612081956/Ana-macOS-202612081956.zip" length="20506798" type="application/octet-stream" sparkle:edSignature="v0GR7W0dClzRMHPuZR1tvNAUwlXVuTJftnG/mU7909/IRAMR5v8b+vjSmIbWgNCt+MHjoGEowW9t5vT6N9NoCA=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Tue, 08 Dec 2026 13:33:15 -0500</pubDate>
-            <sparkle:version>202612081828</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612081828/Ana-macOS-202612081828.zip" length="20503660" type="application/octet-stream" sparkle:edSignature="hCMwaPsY7/C+hkrnKSOuTxdrVWj2dVisFFpXA21UeMhcPZA4JRThdZGl/RVy1XFH5fJuD6/3w18PubE81yCiBQ=="/>
         </item>
     </channel>
 </rss>
