@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Wed, 09 Dec 2026 04:39:53 -0500</pubDate>
+            <sparkle:version>202612090937</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612090937/Ana-macOS-202612090937.zip" length="20899616" type="application/octet-stream" sparkle:edSignature="lwZGs7cDyeG4aaPF4lKmbU8a9HM8mjLpCn9DLOgLcG64aq3YV26jDzGaLA9XemW1E8R1mURtNv2KCUzP02eIBQ=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Wed, 09 Dec 2026 03:35:42 -0500</pubDate>
             <sparkle:version>202612090829</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612090703/Ana-macOS-202612090703.zip" length="20877992" type="application/octet-stream" sparkle:edSignature="NlCQQyphVgnOp8+IQZLwN5Kl6j3OOi5iE5KPh1iz7dRgDAKwZ2EJMD5iem0SdMdxFaRu2le/m4zNP63q6Q+iDQ=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Wed, 09 Dec 2026 01:20:13 -0500</pubDate>
-            <sparkle:version>202612090616</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612090616/Ana-macOS-202612090616.zip" length="20853642" type="application/octet-stream" sparkle:edSignature="Ahd6oZOPaMUEKeQHPMHNYkQxdSYMsNcw5RprNe+S02UwD3jVhIRyK8MLEJF72r7DAUYyBLnNtWc9mUCY2/RWCQ=="/>
         </item>
     </channel>
 </rss>
