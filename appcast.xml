@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Thu, 10 Dec 2026 10:53:49 -0500</pubDate>
+            <sparkle:version>202612101543</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612101543/Ana-macOS-202612101543.zip" length="21260198" type="application/octet-stream" sparkle:edSignature="5nbzmlcFDE97W+73j+voAoQTxR3ptH64C+qKYQlcva9UmiVlZxBhAKojK7/i5Js08SN8+0OWlb/9QnJpstlYCA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Wed, 09 Dec 2026 08:50:46 -0500</pubDate>
             <sparkle:version>202612091348</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612090937/Ana-macOS-202612090937.zip" length="20899616" type="application/octet-stream" sparkle:edSignature="lwZGs7cDyeG4aaPF4lKmbU8a9HM8mjLpCn9DLOgLcG64aq3YV26jDzGaLA9XemW1E8R1mURtNv2KCUzP02eIBQ=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Wed, 09 Dec 2026 03:35:42 -0500</pubDate>
-            <sparkle:version>202612090829</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612090829/Ana-macOS-202612090829.zip" length="20888986" type="application/octet-stream" sparkle:edSignature="L30820S9OGZ6t6MEixhdbIBVgXrdbQzoo8h+3Ww/xf3OjdmnumUK59rZay4HnPlkwqYJlrNnozIsoTOGSWptBQ=="/>
         </item>
     </channel>
 </rss>
