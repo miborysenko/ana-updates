@@ -8,7 +8,7 @@
             <sparkle:version>202612120815</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612120815/Ana-macOS-202612120815.zip" length="22695560" type="application/octet-stream" sparkle:edSignature="DQlMo7m9Ssd/cWHcW0pwcpSomP49DmEbG3avEa6WrMk0C7WQJBUDzaoKr/YZEBuLZ/2uNlCVBZv09kgY8e8hBA=="/>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612120815/Ana-macOS-202612120815.zip" length="22695567" type="application/octet-stream" sparkle:edSignature="NAMROQZD1z/jdXYKwop80fTQMcIY0HEA2W06MzStrzHM/j6p4zfL1AIfmb7Gs9jvBf+S4V5k+JCJ1JFIswDyAQ=="/>
         </item>
         <item>
             <title>0.1.0</title>
