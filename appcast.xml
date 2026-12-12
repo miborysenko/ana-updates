@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Sat, 12 Dec 2026 01:59:00 -0500</pubDate>
+            <sparkle:version>202612120655</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612120655/Ana-macOS-202612120655.zip" length="22638925" type="application/octet-stream" sparkle:edSignature="6YxLutMJGpnqF2vE0JD3ZU4rfNT8Yo10yuNTJacX9OonyKtNKG1vDUJB+tgKfjiejHYBME8a5u/DOMn9cIPgBA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Thu, 10 Dec 2026 17:36:00 -0500</pubDate>
             <sparkle:version>202612102232</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612102213/Ana-macOS-202612102213.zip" length="22324205" type="application/octet-stream" sparkle:edSignature="bben6LAWwmBkNdDHj5UMbqSR/xnm3TkGXTlbzlayAycm81oAfbliGLdlp4J6oKu5SlwD2bPkcDgNA/GMBPKvDw=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Thu, 10 Dec 2026 16:19:54 -0500</pubDate>
-            <sparkle:version>202612102116</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612102116/Ana-macOS-202612102116.zip" length="22318668" type="application/octet-stream" sparkle:edSignature="1ac5vwSLMWi0K4XaIJNJp79y5rOjNoZJzMH14b3xT1CT0mRZCLQkk0J21SWKa69EvOCYkPj13XN6C6TXA7c2DQ=="/>
         </item>
     </channel>
 </rss>
