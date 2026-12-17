@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Thu, 17 Dec 2026 07:48:41 -0500</pubDate>
+            <sparkle:version>202612171245</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612171245/Ana-macOS-202612171245.zip" length="22844299" type="application/octet-stream" sparkle:edSignature="ilM6DOebIzo0NUNpHN7GqVFnp3iPPmwCQAkPYbDumWX4poxBRoQwhI6i5/iCJHy0JUCSYumiS0Q/Bv/stGWRCA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Sun, 13 Dec 2026 22:16:49 -0500</pubDate>
             <sparkle:version>202612140313</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612121111/Ana-macOS-202612121111.zip" length="22698018" type="application/octet-stream" sparkle:edSignature="4DmbLJ+HfKnKOOCklxvdhDlgC45BXYPidjvvyZaOMATKFp7MisLJ2TENkvtmAmB5GKGFIL+RshovQrQJ/vJbAg=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Sat, 12 Dec 2026 03:19:11 -0500</pubDate>
-            <sparkle:version>202612120815</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612120815/Ana-macOS-202612120815.zip" length="22695567" type="application/octet-stream" sparkle:edSignature="NAMROQZD1z/jdXYKwop80fTQMcIY0HEA2W06MzStrzHM/j6p4zfL1AIfmb7Gs9jvBf+S4V5k+JCJ1JFIswDyAQ=="/>
         </item>
     </channel>
 </rss>
