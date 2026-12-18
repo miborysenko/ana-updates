@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Fri, 18 Dec 2026 04:39:59 -0500</pubDate>
+            <sparkle:version>202612180936</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612180936/Ana-macOS-202612180936.zip" length="23296399" type="application/octet-stream" sparkle:edSignature="LTy5IeOGf+jjY3XbOboq+IrQgM3HEtvhDk/A5/BTobG7CaEl9NHHZyqDNddi62YFQDF33ZEYJb88FZG5rReoCw=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Fri, 18 Dec 2026 00:44:08 -0500</pubDate>
             <sparkle:version>202612180535</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612180428/Ana-macOS-202612180428.zip" length="23214795" type="application/octet-stream" sparkle:edSignature="4RU5W1ttOm6NAiBwDSb/vUyZt+g2L0w/0Q/MTJ2eyOoYTFBptMsyCZWAeyP2OfTZ22YteiSZ7+jSRWXT4RgqDA=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Thu, 17 Dec 2026 22:02:06 -0500</pubDate>
-            <sparkle:version>202612180246</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612180246/Ana-macOS-202612180246.zip" length="23201131" type="application/octet-stream" sparkle:edSignature="cu1ekcrhA/EoEufYkpZZj2e+7jeGLHjCeQEeIuNKKUTxTq1DZjoYREd3Yx2Iwcnp5g60GmrU8iSWEugUIgyDCA=="/>
         </item>
     </channel>
 </rss>
