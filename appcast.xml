@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Thu, 17 Dec 2026 22:02:06 -0500</pubDate>
+            <sparkle:version>202612180246</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612180246/Ana-macOS-202612180246.zip" length="23201131" type="application/octet-stream" sparkle:edSignature="cu1ekcrhA/EoEufYkpZZj2e+7jeGLHjCeQEeIuNKKUTxTq1DZjoYREd3Yx2Iwcnp5g60GmrU8iSWEugUIgyDCA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Thu, 17 Dec 2026 18:17:04 -0500</pubDate>
             <sparkle:version>202612172309</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612172011/Ana-macOS-202612172011.zip" length="22897095" type="application/octet-stream" sparkle:edSignature="omF6afAi9Yu+pDLcgzSrZukY05lU6KzVcS+pEUn7V+1aMkX3t4132ptH5i4HY6g0pGhKVFuKcrAMDD2wRSQSAg=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Thu, 17 Dec 2026 11:49:21 -0500</pubDate>
-            <sparkle:version>202612171638</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612171638/Ana-macOS-202612171638.zip" length="22882800" type="application/octet-stream" sparkle:edSignature="5aH5vUMwY6kIMRHGBg7Y0xIyYezZaAj1z77TMysJ3vcchNYyRx3NzRej12h+vzWHQ0HRB5PdPxSS+qYm6a23Aw=="/>
         </item>
     </channel>
 </rss>
