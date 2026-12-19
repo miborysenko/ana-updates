@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Fri, 18 Dec 2026 21:38:15 -0500</pubDate>
+            <sparkle:version>202612190234</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612190234/Ana-macOS-202612190234.zip" length="24077237" type="application/octet-stream" sparkle:edSignature="mDOyMCPB4n0TPrxVkvPXxrc5U2WbirPSlx78bgWuV/7+B7gfS3oUzO5d2m16aG5CRLoXgVrEfDtgdCW5xncwCg=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Fri, 18 Dec 2026 19:54:04 -0500</pubDate>
             <sparkle:version>202612190046</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612182303/Ana-macOS-202612182303.zip" length="23956101" type="application/octet-stream" sparkle:edSignature="MKF3pCu/5JMPPFvLyyLmBwpyprZYDYB57Li8Pybtyymh+gsQQ4Zn+/Bhcan1pDi62PRf2m0kRHl5tiNRn3sgBA=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Fri, 18 Dec 2026 15:53:35 -0500</pubDate>
-            <sparkle:version>202612182046</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612182046/Ana-macOS-202612182046.zip" length="23764547" type="application/octet-stream" sparkle:edSignature="k8b33n1wpYn+ad8SorrgtPZ7btg8TJIN292xhiCWU9ssiNX8YPZ+jnXSCLd5hWB9oo54LyhIrLB949dEgw9+AQ=="/>
         </item>
     </channel>
 </rss>
