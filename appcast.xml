@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Sat, 19 Dec 2026 07:43:19 -0500</pubDate>
+            <sparkle:version>202612191236</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612191236/Ana-macOS-202612191236.zip" length="24280280" type="application/octet-stream" sparkle:edSignature="qJFmrzTE2Gf8nL8djvMW7ilKoeWW0DOuMLiQz1xsGx3LLEd8bViptE72t7bXpJBhTjx9BZrWreKSNelSo19gCA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Sat, 19 Dec 2026 06:06:26 -0500</pubDate>
             <sparkle:version>202612191056</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612190748/Ana-macOS-202612190748.zip" length="24207675" type="application/octet-stream" sparkle:edSignature="svIV8H71y1NvfuyHfA1+bDKQ2aHnFJRS2dvggXUmv1oPWnki4Yk2DYUGwguhet4pbag3WPpsltK/jWb2asuLDw=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Fri, 18 Dec 2026 23:17:07 -0500</pubDate>
-            <sparkle:version>202612190409</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612190409/Ana-macOS-202612190409.zip" length="24147241" type="application/octet-stream" sparkle:edSignature="f6Xm+GiV4CF7FIu5laBiWraOEvFOZWlMrBbeK8L1f/9+RyhU9ncp7MSrXbtZorMlG9FismoXMxcEEHUlsTdFDA=="/>
         </item>
     </channel>
 </rss>
