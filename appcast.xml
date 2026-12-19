@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Fri, 18 Dec 2026 19:54:04 -0500</pubDate>
+            <sparkle:version>202612190046</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612190046/Ana-macOS-202612190046.zip" length="24026896" type="application/octet-stream" sparkle:edSignature="G1WdCu2mTjoZzNir0728wd4gzlKkg0JuNW6jZWejXlNYlNFJdAuWE6DdI/KynJwL6VgAoGpTXIUB8jwfxdtpCA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Fri, 18 Dec 2026 18:13:29 -0500</pubDate>
             <sparkle:version>202612182303</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612182046/Ana-macOS-202612182046.zip" length="23764547" type="application/octet-stream" sparkle:edSignature="k8b33n1wpYn+ad8SorrgtPZ7btg8TJIN292xhiCWU9ssiNX8YPZ+jnXSCLd5hWB9oo54LyhIrLB949dEgw9+AQ=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Fri, 18 Dec 2026 14:32:17 -0500</pubDate>
-            <sparkle:version>202612181927</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612181927/Ana-macOS-202612181927.zip" length="23753315" type="application/octet-stream" sparkle:edSignature="qo60a3Bsb5Fyu0M83nte0/WEG+bqhQ/b6+thVEjekIIXAyBfwZ0mtnOTjmmB0ejyeYdT3Jb9kfuZuudGv1bnBg=="/>
         </item>
     </channel>
 </rss>
