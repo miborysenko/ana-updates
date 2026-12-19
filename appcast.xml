@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Sat, 19 Dec 2026 03:01:12 -0500</pubDate>
+            <sparkle:version>202612190748</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612190748/Ana-macOS-202612190748.zip" length="24207675" type="application/octet-stream" sparkle:edSignature="svIV8H71y1NvfuyHfA1+bDKQ2aHnFJRS2dvggXUmv1oPWnki4Yk2DYUGwguhet4pbag3WPpsltK/jWb2asuLDw=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Fri, 18 Dec 2026 23:17:07 -0500</pubDate>
             <sparkle:version>202612190409</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612190234/Ana-macOS-202612190234.zip" length="24077237" type="application/octet-stream" sparkle:edSignature="mDOyMCPB4n0TPrxVkvPXxrc5U2WbirPSlx78bgWuV/7+B7gfS3oUzO5d2m16aG5CRLoXgVrEfDtgdCW5xncwCg=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Fri, 18 Dec 2026 19:54:04 -0500</pubDate>
-            <sparkle:version>202612190046</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612190046/Ana-macOS-202612190046.zip" length="24026896" type="application/octet-stream" sparkle:edSignature="G1WdCu2mTjoZzNir0728wd4gzlKkg0JuNW6jZWejXlNYlNFJdAuWE6DdI/KynJwL6VgAoGpTXIUB8jwfxdtpCA=="/>
         </item>
     </channel>
 </rss>
