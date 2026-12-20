@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Sun, 20 Dec 2026 03:24:53 -0500</pubDate>
+            <sparkle:version>202612200821</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612200821/Ana-macOS-202612200821.zip" length="24341331" type="application/octet-stream" sparkle:edSignature="xyHy/9fkxBL8m3XacgKYLxkemsfiUjE6HPIIMK9KLNUcvsEWsgKEU1+soXo1+zmCF0x+yHibPpU6R0om9lrPCQ=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Sat, 19 Dec 2026 21:15:43 -0500</pubDate>
             <sparkle:version>202612200212</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612200119/Ana-macOS-202612200119.zip" length="24301889" type="application/octet-stream" sparkle:edSignature="JOgA9AlPwGweuuvTaOzwRKn2Id36cjoJICwEROj8SdQa84xoebmlkPN/DlKsKk7RjNm7k6nivowUreCOR7Q9Bw=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Sat, 19 Dec 2026 18:17:04 -0500</pubDate>
-            <sparkle:version>202612192313</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612192313/Ana-macOS-202612192313.zip" length="24301901" type="application/octet-stream" sparkle:edSignature="6Y8Qn7BwVRnnw307MKzDzxc4Z3uqPuzZ1DaG2wzT971HFynVsR28Bx9orfElKFilMaFTB0oTtR1rSU/+wAOnAw=="/>
         </item>
     </channel>
 </rss>
