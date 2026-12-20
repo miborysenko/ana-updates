@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Sun, 20 Dec 2026 04:57:51 -0500</pubDate>
+            <sparkle:version>202612200954</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612200954/Ana-macOS-202612200954.zip" length="24349199" type="application/octet-stream" sparkle:edSignature="Qgf9TeY/8VDJVLfQm0K8MXrk5IapjX5WE4+74cuVvmsqMEsV+iaNyJb7B+rwKhu7o0n3DCW/MQyHE9Ci0dqlAA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Sun, 20 Dec 2026 04:34:49 -0500</pubDate>
             <sparkle:version>202612200930</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612200911/Ana-macOS-202612200911.zip" length="24344624" type="application/octet-stream" sparkle:edSignature="ZEdRVoQ005c1bW3iAdTNSZYSThQ8XLugplXMjGbFQvEhMFuuQOUxJwiS/00RiAdME+5BLAsIdGRQsf4eqMXTBg=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Sun, 20 Dec 2026 03:24:53 -0500</pubDate>
-            <sparkle:version>202612200821</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612200821/Ana-macOS-202612200821.zip" length="24341331" type="application/octet-stream" sparkle:edSignature="xyHy/9fkxBL8m3XacgKYLxkemsfiUjE6HPIIMK9KLNUcvsEWsgKEU1+soXo1+zmCF0x+yHibPpU6R0om9lrPCQ=="/>
         </item>
     </channel>
 </rss>
