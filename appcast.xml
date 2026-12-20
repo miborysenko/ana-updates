@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Sun, 20 Dec 2026 06:57:00 -0500</pubDate>
+            <sparkle:version>202612201150</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612201150/Ana-macOS-202612201150.zip" length="24398572" type="application/octet-stream" sparkle:edSignature="pSuMTcJC/pKhCBLVwTFioXJzFQF4o1sxgVdVPQjuQtqCdOebu704BIXoh2y5ofFmUfAPSPO5nf42fbArKUYPAw=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Sun, 20 Dec 2026 06:13:18 -0500</pubDate>
             <sparkle:version>202612201109</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612201042/Ana-macOS-202612201042.zip" length="24377190" type="application/octet-stream" sparkle:edSignature="MdSNn5hVz8vSp1AJezHd20tHlUSp/NoKg3C+Oapq+t3zsHtk5vDqcUiInDBHF/etYfUp0kMQdjJ3G9eAVLf7Bw=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Sun, 20 Dec 2026 04:57:51 -0500</pubDate>
-            <sparkle:version>202612200954</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612200954/Ana-macOS-202612200954.zip" length="24349199" type="application/octet-stream" sparkle:edSignature="Qgf9TeY/8VDJVLfQm0K8MXrk5IapjX5WE4+74cuVvmsqMEsV+iaNyJb7B+rwKhu7o0n3DCW/MQyHE9Ci0dqlAA=="/>
         </item>
     </channel>
 </rss>
