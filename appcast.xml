@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Sun, 20 Dec 2026 06:13:18 -0500</pubDate>
+            <sparkle:version>202612201109</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612201109/Ana-macOS-202612201109.zip" length="24381200" type="application/octet-stream" sparkle:edSignature="VK3tOOVSShT1x+cNZ++H8nMeIX6PPVcvlzjuAXQuXmtjxJhETDt9x9g5dcqCL6XFwCeDHHFHmIRS0+ufChvABA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Sun, 20 Dec 2026 05:45:36 -0500</pubDate>
             <sparkle:version>202612201042</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612200954/Ana-macOS-202612200954.zip" length="24349199" type="application/octet-stream" sparkle:edSignature="Qgf9TeY/8VDJVLfQm0K8MXrk5IapjX5WE4+74cuVvmsqMEsV+iaNyJb7B+rwKhu7o0n3DCW/MQyHE9Ci0dqlAA=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Sun, 20 Dec 2026 04:34:49 -0500</pubDate>
-            <sparkle:version>202612200930</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612200930/Ana-macOS-202612200930.zip" length="24345750" type="application/octet-stream" sparkle:edSignature="1tb5APSUCQxZU8b67E0KX9vuKfOhSEUsXTHgHMnrsp9vY8ucT2az+GlsISw2WQd2NJbErN2UgbRtXyOBSmj2Dw=="/>
         </item>
     </channel>
 </rss>
