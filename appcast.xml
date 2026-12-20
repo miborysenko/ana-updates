@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Sun, 20 Dec 2026 12:11:44 -0500</pubDate>
+            <sparkle:version>202612201708</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612201708/Ana-macOS-202612201708.zip" length="24606501" type="application/octet-stream" sparkle:edSignature="NqQJ8Y3HWExcSrogwNQMvLHlOrdXpa3PhaVJ+fLxfBt6Wr9y7U0TDOf/s8aiE6oVPq9GV8K84N/hQZxPqL7YDg=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Sun, 20 Dec 2026 10:59:59 -0500</pubDate>
             <sparkle:version>202612201556</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612201516/Ana-macOS-202612201516.zip" length="24501513" type="application/octet-stream" sparkle:edSignature="epYQtaehRF3Y4gYa+8cRCgP+DdAyHcfOjM4z6T6U8sOD6aSycyGZ8bvmtv4VjpijN2Gtoeh534+takN9QkAFDw=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Sun, 20 Dec 2026 09:34:02 -0500</pubDate>
-            <sparkle:version>202612201431</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612201431/Ana-macOS-202612201431.zip" length="24471142" type="application/octet-stream" sparkle:edSignature="STzYmqF4BH0Q2bx55oyr7s+GZO2NyYoVkxm2r+H1Qom6FUXy+AIlq1eV9sg7+xfOupENPfcr33L0G7lRi9GLAw=="/>
         </item>
     </channel>
 </rss>
