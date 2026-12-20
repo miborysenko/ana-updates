@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Sun, 20 Dec 2026 04:34:49 -0500</pubDate>
+            <sparkle:version>202612200930</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612200930/Ana-macOS-202612200930.zip" length="24345750" type="application/octet-stream" sparkle:edSignature="1tb5APSUCQxZU8b67E0KX9vuKfOhSEUsXTHgHMnrsp9vY8ucT2az+GlsISw2WQd2NJbErN2UgbRtXyOBSmj2Dw=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Sun, 20 Dec 2026 04:15:21 -0500</pubDate>
             <sparkle:version>202612200911</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612200821/Ana-macOS-202612200821.zip" length="24341331" type="application/octet-stream" sparkle:edSignature="xyHy/9fkxBL8m3XacgKYLxkemsfiUjE6HPIIMK9KLNUcvsEWsgKEU1+soXo1+zmCF0x+yHibPpU6R0om9lrPCQ=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Sat, 19 Dec 2026 21:15:43 -0500</pubDate>
-            <sparkle:version>202612200212</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612200212/Ana-macOS-202612200212.zip" length="24319582" type="application/octet-stream" sparkle:edSignature="dg8FEjOFzrKUCwLSxksufUGDNEAr5VVitTj1Z4cmrETivu5cZ2mJULa9dfppQZGw4ZEWuF33dZ6G03vmIseCDA=="/>
         </item>
     </channel>
 </rss>
