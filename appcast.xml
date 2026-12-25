@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Thu, 24 Dec 2026 19:18:47 -0500</pubDate>
+            <sparkle:version>202612242350</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612242350/Ana-macOS-202612242350.zip" length="26287265" type="application/octet-stream" sparkle:edSignature="pPrrftPYp+U9bMFtlSg0Im7djalv9EreX7amh/EKjFBxVtlzq0LRSMYjC3Bu4k64vspJE46f42ygx5kbH/waDg=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Thu, 24 Dec 2026 03:48:55 -0500</pubDate>
             <sparkle:version>202612240801</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612240347/Ana-macOS-202612240347.zip" length="26285116" type="application/octet-stream" sparkle:edSignature="+ezxc1weerdnpdGOyfEKGt+UdIpN+bzQUECCZ06FFoobZrIRarVZ1hpZ9V02rdctGYfzJzG+iuklTfE065HOCQ=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Wed, 23 Dec 2026 18:40:44 -0500</pubDate>
-            <sparkle:version>202612232329</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612232329/Ana-macOS-202612232329.zip" length="26227726" type="application/octet-stream" sparkle:edSignature="NbEEKPWnVrvdnRlFf9l6BS+ov9JyUk8D3DF09h4nftKDrtojbghXZOPej3IZToIhFS4E98P4rLmBus0Rie30Dg=="/>
         </item>
     </channel>
 </rss>
