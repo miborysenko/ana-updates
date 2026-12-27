@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Sun, 27 Dec 2026 09:39:59 -0500</pubDate>
+            <sparkle:version>202612271429</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612271429/Ana-macOS-202612271429.zip" length="28837489" type="application/octet-stream" sparkle:edSignature="+TJE9P7s0sQ4BQlHuR3+RVjSeFATFmaz+yjlgqASjY1lGTpFMNrPB6DubD6ei3jsUoh4f+5XuL21p3INEONnCA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Sun, 27 Dec 2026 06:02:12 -0500</pubDate>
             <sparkle:version>202612271041</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612270539/Ana-macOS-202612270539.zip" length="28650740" type="application/octet-stream" sparkle:edSignature="sxou+gjXrZSALls7PsllzJ/G6AszxKj8HQo33yjbDznlAwtxWzF6d5gIeD7h6/I43FwhFOiQnf0YbHgIOTxWBg=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Fri, 25 Dec 2026 08:50:53 -0500</pubDate>
-            <sparkle:version>202612250850</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612250850/Ana-macOS-202612250850.zip" length="26287767" type="application/octet-stream" sparkle:edSignature="bCJto2d4JyMwNiOKm+KKa2061OOO7bsDiqVA5BLZEAvfslNpEjhTVPvWXyiJLR24qf2faZ6kqwAxanzRGs9OAw=="/>
         </item>
     </channel>
 </rss>
