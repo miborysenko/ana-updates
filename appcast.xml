@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Mon, 28 Dec 2026 18:51:34 -0500</pubDate>
+            <sparkle:version>202612282319</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612282319/Ana-macOS-202612282319.zip" length="31251327" type="application/octet-stream" sparkle:edSignature="nKv7aK4aT/d+2Lsazz1SFz3nrCmyMgmOFAZDmbho+1tyxJFJ07phb1xv1BganEklGvh9tLEbKcA8qU0MEWCMDQ=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Mon, 28 Dec 2026 04:40:16 -0500</pubDate>
             <sparkle:version>202612280923</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612280144/Ana-macOS-202612280144.zip" length="30191842" type="application/octet-stream" sparkle:edSignature="FyP+q6qJA/3owaOKdCFOwtgXx/l8NQOKFdEoUn4bfnvuJdcgkgAcqTHI7VrD0MyAAIkgiOdf513IEIAtbmv2CQ=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Sun, 27 Dec 2026 09:39:59 -0500</pubDate>
-            <sparkle:version>202612271429</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612271429/Ana-macOS-202612271429.zip" length="28837489" type="application/octet-stream" sparkle:edSignature="+TJE9P7s0sQ4BQlHuR3+RVjSeFATFmaz+yjlgqASjY1lGTpFMNrPB6DubD6ei3jsUoh4f+5XuL21p3INEONnCA=="/>
         </item>
     </channel>
 </rss>
