@@ -4,6 +4,14 @@
         <title>Ana</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Mon, 28 Dec 2026 22:20:56 -0500</pubDate>
+            <sparkle:version>202612290314</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612290314/Ana-macOS-202612290314.zip" length="31265381" type="application/octet-stream" sparkle:edSignature="026p//+5BNXcI+7GQPWA7bgeFKawGTUsVMZuTw22Gqt+huVRUOlnORTXaR1cPz/WiDNcxv14qGw5ZODVCPnnCA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Mon, 28 Dec 2026 21:36:23 -0500</pubDate>
             <sparkle:version>202612290230</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612290151/Ana-macOS-202612290151.zip" length="31251295" type="application/octet-stream" sparkle:edSignature="coc2DC9UYcB5vfx/Xr0eUKaYmhQz+36i2a12GZVRGaWCU5YKHwpYF/jdP+0uZix2IjPl4ZPnLUiOZa+Mp0EABQ=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Mon, 28 Dec 2026 18:51:34 -0500</pubDate>
-            <sparkle:version>202612282319</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/miborysenko/ana-updates/releases/download/mac-202612282319/Ana-macOS-202612282319.zip" length="31251327" type="application/octet-stream" sparkle:edSignature="nKv7aK4aT/d+2Lsazz1SFz3nrCmyMgmOFAZDmbho+1tyxJFJ07phb1xv1BganEklGvh9tLEbKcA8qU0MEWCMDQ=="/>
         </item>
     </channel>
 </rss>
